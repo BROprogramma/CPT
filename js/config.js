@@ -4,10 +4,10 @@ let respecConfig = {
   //-- title is verplicht! Neem hier de titel van het document op ----------------------
   title:
     "Catalogus registratie ondergrond Geotechnisch Sondeeronderzoek (CPT)",
-  //subtitle: "Versie 2.0",
+  subtitle: "Versie 2.0",
   //-- specStatus is verplicht! (activeer 1 van de volgende) --------------------------
-  specStatus: "wv",// Werkversie
-  //specStatus: "cv",               // Consultatieversie
+  //specStatus: "wv",// Werkversie
+  specStatus: "cv",               // Consultatieversie
   //specStatus: "vv",               // Versie ter vaststelling
   //specStatus: "def",              // Vastgestelde versie
   //specStatus: "basis",            // Basis Document
@@ -31,7 +31,7 @@ let respecConfig = {
   shortName: "cpt",
   //-- publishDate is verplicht -------------------------------------------------------
   //-- De tag moet ingevuld zijn om de hyperlinks “Laatst gepubliceerde versie” en “Vorige versie” bovenaan de catalogus te tonen. Dit geldt ook voor een werkversie.
-  publishDate: "2026-08-12",
+  publishDate: "2026-12-09",
   //custom header lines
   //publishVersion en previousVersion in de Werkversie invullen als “ “ (d.w.z. een spatie). De tag moet ingevuld zijn om de hyperlinks bovenaan de catalogus te tonen.
   publishVersion: " ",
