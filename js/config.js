@@ -39,6 +39,8 @@ let respecConfig = {
   //-- Voor dit blok geldt: alleen als er eerdere versies zijn en altijd beiden aan/uit!
   previousPublishDate: "2022-09-01",
   previousMaturity: "def",
+  //-- De vorige versie is gepubliceerd als IM en met hoofdletters; de automatisch samengestelde link klopt daarom niet.
+  prevVersion: "https://docs.geostandaarden.nl/bro/def-im-CPT-20220901",
   //-- de namen van de Editor(s) / Redacteur(en)---------------------------------------
   //-- vul in: per Editor: name:, company:, companyURL: -------------------------------
   editors: [
