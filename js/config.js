@@ -31,7 +31,7 @@ let respecConfig = {
   shortName: "cpt",
   //-- publishDate is verplicht -------------------------------------------------------
   //-- De tag moet ingevuld zijn om de hyperlinks “Laatst gepubliceerde versie” en “Vorige versie” bovenaan de catalogus te tonen. Dit geldt ook voor een werkversie.
-  publishDate: "2026-12-09",
+  publishDate: "2026-12-18",
   //custom header lines
   //publishVersion en previousVersion in de Werkversie invullen als “ “ (d.w.z. een spatie). De tag moet ingevuld zijn om de hyperlinks bovenaan de catalogus te tonen.
   publishVersion: " ",
